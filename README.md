@@ -1,4 +1,9 @@
 # WatchX
+[![Pub Version](https://img.shields.io/pub/v/watch_x)](https://pub.dev/packages/watch_x)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/youngcet/watch_x/blob/main/LICENSE)
+<a href="https://pub.dev/packages/watch_x"><img src="https://badgen.net/pub/points/watch_x" alt="Pub points"></a>
+<a href="https://pub.dev/packages/watch_x"><img src="https://badgen.net/pub/likes/watch_x" alt="Pub Likes"></a>
+<a href="https://pub.dev/packages/watch_x"><img src="https://badgen.net/pub/popularity/watch_x" alt="Pub popularity"></a>
 
 **WatchX** is a lightweight, reactive state management solution for Flutter that allows you to "watch" individual fields and automatically rebuild your widgets when the values change.  
 
@@ -80,4 +85,4 @@ XListenableBuilder(
 ```
 
 ## Licensing
-This project is licensed under the MIT License - see the [LICENSE](https://github.com/youngcet/watch_x/blob/master/LICENSE) file for details.
+This project is licensed under the MIT License - see the [LICENSE](https://github.com/youngcet/watch_x/blob/main/LICENSE) file for details.
